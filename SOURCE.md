@@ -1,0 +1,56 @@
+# Spis źródeł · Quellverzeichnis · Source inventory
+
+| Archiwum · Archiv · Archive | Pliki · Dateien · Files |
+|---|---:|
+| [adaptive-science-banner](source/adaptive-science-banner.zip) | 3 |
+| [express-shipping-tile](source/express-shipping-tile.zip) | 3 |
+| [oca-accessibility](source/oca-accessibility.zip) | 3 |
+| [oca-account-design](source/oca-account-design.zip) | 3 |
+| [oca-antibot](source/oca-antibot.zip) | 1 |
+| [oca-aromatic-bromination](source/oca-aromatic-bromination.zip) | 6 |
+| [oca-aryl-bromination](source/oca-aryl-bromination.zip) | 5 |
+| [oca-aryl-iodination](source/oca-aryl-iodination.zip) | 5 |
+| [oca-assortment-appearance](source/oca-assortment-appearance.zip) | 2 |
+| [oca-catalogue-settings](source/oca-catalogue-settings.zip) | 1 |
+| [oca-checkout-steps](source/oca-checkout-steps.zip) | 3 |
+| [oca-china-eu-shipping](source/oca-china-eu-shipping.zip) | 1 |
+| [oca-contact-escrow](source/oca-contact-escrow.zip) | 4 |
+| [oca-customer-email-verification](source/oca-customer-email-verification.zip) | 1 |
+| [oca-direct-crypto-payments](source/oca-direct-crypto-payments.zip) | 4 |
+| [oca-editorial-studio](source/oca-editorial-studio.zip) | 7 |
+| [oca-energy-motion](source/oca-energy-motion.zip) | 3 |
+| [oca-equipment-transition](source/oca-equipment-transition.zip) | 1 |
+| [oca-flag-canvas](source/oca-flag-canvas.zip) | 30 |
+| [oca-gold-back-to-top](source/oca-gold-back-to-top.zip) | 3 |
+| [oca-header-motion](source/oca-header-motion.zip) | 1 |
+| [oca-home-product-layout](source/oca-home-product-layout.zip) | 1 |
+| [oca-indexing-bot](source/oca-indexing-bot.zip) | 2 |
+| [oca-international-seo](source/oca-international-seo.zip) | 6 |
+| [oca-lido-map-shipping](source/oca-lido-map-shipping.zip) | 8 |
+| [oca-live-product-search](source/oca-live-product-search.zip) | 5 |
+| [oca-map-reliability](source/oca-map-reliability.zip) | 12 |
+| [oca-molecular-view](source/oca-molecular-view.zip) | 112 |
+| [oca-pgp-privacy](source/oca-pgp-privacy.zip) | 4 |
+| [oca-pickup](source/oca-pickup.zip) | 5 |
+| [oca-product-heading-layout](source/oca-product-heading-layout.zip) | 3 |
+| [oca-resend-mailer](source/oca-resend-mailer.zip) | 1 |
+| [oca-robots-indexing-fix](source/oca-robots-indexing-fix.zip) | 1 |
+| [oca-runtime-accelerator](source/oca-runtime-accelerator.zip) | 5 |
+| [oca-sekcja-naukowa--01](source/oca-sekcja-naukowa--01.zip) | 11 |
+| [oca-sekcja-naukowa--02](source/oca-sekcja-naukowa--02.zip) | 13 |
+| [oca-sekcja-naukowa--03](source/oca-sekcja-naukowa--03.zip) | 12 |
+| [oca-sekcja-naukowa--04](source/oca-sekcja-naukowa--04.zip) | 21 |
+| [oca-sekcja-naukowa--05](source/oca-sekcja-naukowa--05.zip) | 26 |
+| [oca-sekcja-naukowa--06](source/oca-sekcja-naukowa--06.zip) | 12 |
+| [oca-seo-control](source/oca-seo-control.zip) | 2 |
+| [oca-shared-brand](source/oca-shared-brand.zip) | 3 |
+| [oca-shop-header](source/oca-shop-header.zip) | 6 |
+| [oca-sitekit-compatibility](source/oca-sitekit-compatibility.zip) | 1 |
+| [oca-smart-assistant](source/oca-smart-assistant.zip) | 6 |
+| [oca-storefront-refinements](source/oca-storefront-refinements.zip) | 4 |
+| [ocamol-logo](source/ocamol-logo.zip) | 1 |
+| [ocamol-public](source/ocamol-public.zip) | 2 |
+| [overrides](source/overrides.zip) | 1 |
+| [site-function-knowledge](source/site-function-knowledge.zip) | 2 |
+| [tagi-witryny](source/tagi-witryny.zip) | 1 |
+| [theme](source/theme.zip) | 5 |
