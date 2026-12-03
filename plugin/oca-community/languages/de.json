@@ -1,0 +1,89 @@
+{
+  "navigation": "Shopnavigation",
+  "language": "Sprache des Imports",
+  "setup": "Wähle die Sprache der Seiten und Beispielprodukte. Ein erneuter Import ergänzt fehlende Einträge und erhält deine Änderungen.",
+  "makehome": "Die importierte Startseite als Homepage dieser Website festlegen.",
+  "install": "Shop importieren",
+  "done": "Import abgeschlossen. Seiten und Produkte können jetzt bearbeitet werden.",
+  "open": "Startseite öffnen",
+  "forbidden": "Berechtigung fehlt.",
+  "collision": "Diese SKU gehört zu einem anderen Produkt. Prüfe sie vor dem nächsten Import.",
+  "browse": "Katalog öffnen",
+  "search": "Produkte suchen",
+  "all": "Gesamten Shop durchsuchen",
+  "noresults": "Auf dieser Seite gibt es keine passenden Produkte.",
+  "shop": "Alle Produkte im Shop",
+  "pages": {
+    "home": "Start",
+    "catalogue": "Katalog",
+    "guide": "Ratgeber",
+    "shipping": "Versand",
+    "payment": "Zahlung"
+  },
+  "headings": {
+    "home": "Start",
+    "catalogue": "Katalog",
+    "guide": "Ratgeber",
+    "shipping": "Versand",
+    "payment": "Zahlung"
+  },
+  "intro": {
+    "catalogue": "Suche nach Produktnamen oder einem Wort aus der Beschreibung.",
+    "shipping": "So funktioniert die Versandauswahl in diesem Shop.",
+    "payment": "Die für eine Bestellung verfügbaren Zahlungsarten werden an der Kasse angezeigt.",
+    "home": "Ausstattung für den Laborarbeitsplatz. Vergleiche Artikel und Spezifikationen und wähle den Versand.",
+    "guide": "Grundlagen für den Vergleich von Ausstattung vor dem Kauf."
+  },
+  "articles": {
+    "shipping": [
+      [
+        "Versandzone",
+        "Gib deine Adresse im Warenkorb oder an der Kasse ein. Methoden und Kosten richten sich nach der für diese Adresse hinterlegten Versandzone."
+      ],
+      [
+        "Abholung",
+        "Falls der Shop für deine Zone Abholung anbietet, kannst du sie in der Versandauswahl wählen."
+      ]
+    ],
+    "payment": [
+      [
+        "Bestellübersicht",
+        "Prüfe vor der Bestellung Artikel, Versandkosten und Gesamtbetrag an der Kasse."
+      ],
+      [
+        "Bestätigung",
+        "WooCommerce zeigt die Bestätigung mit einer Bestellnummer an, sobald die Bestellung angenommen wurde."
+      ]
+    ],
+    "guide": [
+      [
+        "Volumen und Maße",
+        "Vergleiche Nennvolumen und Maße mit dem Platz am Arbeitsplatz."
+      ],
+      [
+        "Lieferumfang",
+        "Prüfe Stückzahl, Material und Lieferumfang auf der Produktseite."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "sku": "BEAKER",
+      "price": "9.00",
+      "name": "Becherglas 250 ml",
+      "description": "Beispielartikel für ein Becherglas mit Skala und Ausguss."
+    },
+    {
+      "sku": "RACK",
+      "price": "18.00",
+      "name": "Reagenzglasständer",
+      "description": "Ständer für zwölf Röhrchen zur Organisation des Arbeitsplatzes."
+    },
+    {
+      "sku": "CYL",
+      "price": "15.00",
+      "name": "Messzylinder 100 ml",
+      "description": "Beispielartikel für einen Standzylinder mit gut lesbarer Skala."
+    }
+  ]
+}

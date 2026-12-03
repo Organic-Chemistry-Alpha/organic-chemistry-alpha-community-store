@@ -1,0 +1,89 @@
+{
+  "navigation": "Nawigacja po sklepie",
+  "language": "Język importu",
+  "setup": "Wybierz język stron i przykładowych produktów. Ponowny import uzupełni brakujące elementy i zachowa Twoje poprawki.",
+  "makehome": "Ustaw utworzoną stronę startową jako stronę główną tej witryny.",
+  "install": "Importuj sklep",
+  "done": "Import zakończony. Możesz edytować strony i produkty.",
+  "open": "Otwórz stronę startową",
+  "forbidden": "Brak uprawnień.",
+  "collision": "Ten SKU należy do innego produktu. Sprawdź go przed ponowieniem importu.",
+  "browse": "Otwórz katalog",
+  "search": "Szukaj produktów",
+  "all": "Szukaj w całym sklepie",
+  "noresults": "Brak pasujących produktów na tej stronie.",
+  "shop": "Wszystkie produkty w sklepie",
+  "pages": {
+    "home": "Start",
+    "catalogue": "Katalog",
+    "guide": "Poradnik",
+    "shipping": "Dostawa",
+    "payment": "Płatności"
+  },
+  "headings": {
+    "home": "Start",
+    "catalogue": "Katalog",
+    "guide": "Poradnik",
+    "shipping": "Dostawa",
+    "payment": "Płatności"
+  },
+  "intro": {
+    "catalogue": "Wyszukaj produkty według nazwy lub słowa z opisu.",
+    "shipping": "Sprawdź, jak działa wybór dostawy w tym sklepie.",
+    "payment": "Formy płatności dostępne dla zamówienia pojawiają się w kasie.",
+    "home": "Wyposażenie stanowiska laboratoryjnego. Przeglądaj asortyment, sprawdź parametry i wybierz sposób dostawy.",
+    "guide": "Podstawowe informacje do porównywania wyposażenia przed zakupem."
+  },
+  "articles": {
+    "shipping": [
+      [
+        "Strefa dostawy",
+        "Wpisz adres w koszyku lub kasie. Dostępne metody i ich koszt zależą od ustawień strefy dla tego adresu."
+      ],
+      [
+        "Odbiór",
+        "Jeśli sklep oferuje odbiór osobisty dla Twojej strefy, wybierz go wśród metod dostawy."
+      ]
+    ],
+    "payment": [
+      [
+        "Podsumowanie zamówienia",
+        "Przed złożeniem zamówienia sprawdź pozycje, koszt dostawy i sumę w kasie."
+      ],
+      [
+        "Potwierdzenie",
+        "Po przyjęciu zamówienia WooCommerce wyświetli potwierdzenie z numerem zamówienia."
+      ]
+    ],
+    "guide": [
+      [
+        "Pojemność i wymiary",
+        "Porównaj nominalną pojemność i wymiary z miejscem dostępnym na stanowisku."
+      ],
+      [
+        "Co zawiera zestaw",
+        "Na karcie produktu sprawdź liczbę sztuk, materiał i zawartość zestawu."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "sku": "BEAKER",
+      "price": "9.00",
+      "name": "Zlewka szklana 250 ml",
+      "description": "Przykładowa karta zlewki z podziałką i wylewem."
+    },
+    {
+      "sku": "RACK",
+      "price": "18.00",
+      "name": "Stojak na probówki",
+      "description": "Stojak na dwanaście probówek do organizacji stanowiska."
+    },
+    {
+      "sku": "CYL",
+      "price": "15.00",
+      "name": "Cylinder miarowy 100 ml",
+      "description": "Przykładowa karta cylindra ze stopką i czytelną skalą."
+    }
+  ]
+}
