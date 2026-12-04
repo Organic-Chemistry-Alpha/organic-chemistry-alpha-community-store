@@ -6,9 +6,9 @@ Bezpłatny sklep z wyposażeniem oparty na pracy wykonanej dla **organicchemistr
 
 Ten projekt powstał dla osób, których nie stać na zlecenie budowy własnej witryny. Możesz bezpłatnie pobrać kod, zmienić wygląd, prowadzić własny sklep i udostępniać swoje zmiany na warunkach licencji.
 
-<a href="https://organicchemistryalpha.com/produkt/organic-chemistry-alpha-wydanie-instalacyjne-1-0-0/"><kbd><strong>Kup wersję instalacyjną za 500 zł</strong></kbd></a>
+<a href="https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/Organic-Chemistry-Alpha-1.0.0.zip"><kbd><strong>Pobierz bezpłatnie pełne wydanie Organic Chemistry Alpha 1.0.0 (ZIP)</strong></kbd></a>
 
-Wydanie instalacyjne zawiera paczkę ZIP z instrukcją. Po potwierdzeniu wpłaty sklep wysyła e-mailem link do pobrania.
+Paczka zawiera instrukcję instalacji. Pobierzesz ją bez konta GitHub i składania zamówienia. Jeśli chcesz wesprzeć moją pracę, [wybierz adres do dobrowolnej wpłaty](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads#dobrowolne-wsparcie).
 
 ## Uruchom własny sklep
 
