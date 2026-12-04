@@ -6,6 +6,10 @@ Bezpłatny sklep z wyposażeniem oparty na pracy wykonanej dla **organicchemistr
 
 Ten projekt powstał dla osób, których nie stać na zlecenie budowy własnej witryny. Możesz bezpłatnie pobrać kod, zmienić wygląd, prowadzić własny sklep i udostępniać swoje zmiany na warunkach licencji.
 
+<a href="https://organicchemistryalpha.com/produkt/organic-chemistry-alpha-wydanie-instalacyjne-1-0-0/"><kbd><strong>Kup wersję instalacyjną za 500 zł</strong></kbd></a>
+
+Wydanie instalacyjne zawiera paczkę ZIP z instrukcją. Po potwierdzeniu wpłaty sklep wysyła e-mailem link do pobrania.
+
 ## Uruchom własny sklep
 
 Potrzebujesz WordPressa z możliwością instalacji własnych motywów i wtyczek. Możesz zacząć za darmo na własnym komputerze. Publiczne uruchomienie zwykle wiąże się z kosztami domeny i hostingu. Sklep przyjmujący zamówienia wymaga HTTPS i własnej konfiguracji płatności. Operator może naliczać prowizję. Sprawdziliśmy zestaw z WordPressem 7.1.5, WooCommerce 11.3.1, PHP 8.4 i MariaDB 11.8. [Wymagania WooCommerce](https://woocommerce.com/document/server-requirements/).
