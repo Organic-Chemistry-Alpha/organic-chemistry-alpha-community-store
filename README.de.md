@@ -6,6 +6,30 @@ Kostenloser Ausstattungsshop auf Grundlage der Entwicklung für **organicchemist
 
 Dieses Projekt ist für Menschen gedacht, denen die finanziellen Mittel für eine eigene Agenturwebsite fehlen. Du kannst den Code kostenlos herunterladen, anpassen, einen eigenen Shop betreiben und Änderungen unter den Lizenzbedingungen weitergeben.
 
+## Live-Demos und Videorundgänge
+
+Die Demos zeigen beide Vollversionen 1.0.0 aus Sicht der Besucher nach dem Import in WordPress. Sie lassen sich auf dem Smartphone oder Computer ohne Installation und Anmeldung öffnen. Beide MP4-Videos enthalten eingeblendete polnische Texte (H.264, 1920 × 1080, 30 Bilder/s).
+
+Die Rundgänge zeigen die vollständigen ZIP-Installationspakete. Der Community-Importer in diesem Repository erstellt ein eigenes Startpaket mit fünf Seiten und drei Beispielprodukten.
+
+### Organic Chemistry Alpha
+
+[Shop öffnen](https://organic-chemistry-alpha-podglad.lxlewy.chatgpt.site/) · [Video ansehen (40 s)](https://organic-chemistry-alpha-podglad.lxlewy.chatgpt.site/film/Organic-Chemistry-Alpha-1.0.0.mp4) · [MP4 aus diesem Repository herunterladen (4,6 MB)](./Organic-Chemistry-Alpha-1.0.0.mp4?raw=1)
+
+Die Vollversion enthält **133 WooCommerce-Produkte und 151 Varianten**. Die Suche nach `pompa` führt zur Produktseite **Pompa próżniowa z eksykatorem** (Vakuumpumpe mit Exsikkator). Beim Erhöhen der Menge von einem auf zwei Stück aktualisiert sich der Warenwert von 370 € auf **740 €**. Der Warenkorb speichert die Auswahl im Browser. Für Bestellungen und Zahlungen ist eine eigene Installation erforderlich. Unter **Modele** (Modelle) lässt sich Essigsäure (`64-19-7`) aufrufen. Das 3D-Modell ist drehbar. Über **MEP** öffnet sich die Karte des molekularen elektrostatischen Potenzials.
+
+**Im Video**  
+0:00 Startseite · 0:06 Suche · 0:12 Produktdetails · 0:18 Warenkorb · 0:23 Katalog mit 22 Geräten · 0:29 3D-Modell · 0:34 MEP-Karte.
+
+### LidocaineShop
+
+[Katalog öffnen](https://lidocaineshop-podglad.lxlewy.chatgpt.site/) · [Video ansehen (36 s)](https://lidocaineshop-podglad.lxlewy.chatgpt.site/film/LidocaineShop-1.0.0.mp4) · [MP4 aus diesem Repository herunterladen (3,9 MB)](./LidocaineShop-1.0.0.mp4?raw=1)
+
+Nach dem Import öffnet sich die Startseite als Katalog im Urlaubsmodus. Die Suche nach `94-09-7` liefert zwei Einträge, die zur jeweiligen Seite im PDF-Katalog führen. Unter **Urządzenia** (Geräte) können die Glasreaktoren **SF-50L** und **SF-100L** ausgewählt werden. Mit **Porównaj** (vergleichen) lassen sich Fassungsvermögen, Leistung, Stromversorgung und Preis gegenüberstellen. Auf der Detailseite eines Reaktors steht das PDF-Datenblatt in acht Sprachen zum Download bereit.
+
+**Im Video**  
+0:00 Startseite · 0:06 CAS-Suche · 0:12 drei Gerätegruppen · 0:18 Reaktorauswahl · 0:23 Vergleich · 0:30 PDF-Dokumentation.
+
 ## Einen eigenen Shop einrichten
 
 Du brauchst WordPress mit der Möglichkeit, eigene Plugins und Themes zu installieren. Auf dem eigenen Rechner kannst du kostenlos starten. Für den öffentlichen Betrieb fallen meist Hosting- und Domainkosten an. Richte HTTPS und eigene Zahlungsarten ein. Zahlungsanbieter können Transaktionsgebühren berechnen. Getestet mit WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.4 und MariaDB 11.8. [WooCommerce-Systemanforderungen](https://woocommerce.com/document/server-requirements/).

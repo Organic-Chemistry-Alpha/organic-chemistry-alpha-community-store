@@ -6,6 +6,30 @@ A free equipment storefront based on the work developed for **organicchemistryal
 
 This project is for people who cannot afford to commission their own website. You can download the code for free, adapt its design, run your own commercial store and redistribute your changes under the licence terms.
 
+## Live demos and video walkthroughs
+
+Explore each full 1.0.0 package from the visitor’s perspective after it has been imported into WordPress. Both demos work on a phone or computer without installation or sign-in. Both MP4 videos have on-screen Polish captions (H.264, 1920 × 1080, 30 fps).
+
+These walkthroughs show the full installer ZIPs. The Community importer in this repository creates its own starter set of five pages and three sample products.
+
+### Organic Chemistry Alpha
+
+[Explore the shop](https://organic-chemistry-alpha-podglad.lxlewy.chatgpt.site/) · [Watch the video (40 s)](https://organic-chemistry-alpha-podglad.lxlewy.chatgpt.site/film/Organic-Chemistry-Alpha-1.0.0.mp4) · [Download the MP4 from this repository (4.6 MB)](./Organic-Chemistry-Alpha-1.0.0.mp4?raw=1)
+
+The full edition includes **133 WooCommerce products and 151 variations**. Search for `pompa`, open **Pompa próżniowa z eksykatorem** (vacuum pump with desiccator), and set the quantity to two. The basket updates from €370 for one unit to **€740 for two**. It stores items in your browser. Taking orders and payments requires your own installation. Under **Modele** (models), search for acetic acid (`64-19-7`), rotate its 3D model, and switch to the molecular electrostatic potential (MEP) map.
+
+**Video chapters**  
+0:00 home page · 0:06 search · 0:12 pump details · 0:18 basket · 0:23 catalogue of 22 instruments · 0:29 3D model · 0:34 MEP map.
+
+### LidocaineShop
+
+[Explore the catalogue](https://lidocaineshop-podglad.lxlewy.chatgpt.site/) · [Watch the video (36 s)](https://lidocaineshop-podglad.lxlewy.chatgpt.site/film/LidocaineShop-1.0.0.mp4) · [Download the MP4 from this repository (3.9 MB)](./LidocaineShop-1.0.0.mp4?raw=1)
+
+The imported home page opens as a catalogue in vacation mode. Search for `94-09-7` to find two entries that link to their respective PDF catalogue pages. Under **Urządzenia** (equipment), select the **SF-50L** and **SF-100L** glass reactors and choose **Porównaj** (compare) to see capacity, power, supply voltage and price side by side. Open a reactor’s detail card to select and download its PDF specification in one of eight languages.
+
+**Video chapters**  
+0:00 home page · 0:06 CAS lookup · 0:12 three equipment collections · 0:18 reactor selection · 0:23 comparison · 0:30 PDF documentation.
+
 ## Set up your own shop
 
 You need WordPress with permission to install plugins and themes. You can start on your own computer for free. A public shop usually needs hosting, a domain, HTTPS and your own payment configuration. Your payment provider may charge transaction fees. Tested with WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.4 and MariaDB 11.8. [WooCommerce requirements](https://woocommerce.com/document/server-requirements/).

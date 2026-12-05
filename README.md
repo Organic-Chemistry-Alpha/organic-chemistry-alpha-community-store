@@ -10,6 +10,30 @@ Ten projekt powstał dla osób, których nie stać na zlecenie budowy własnej w
 
 Paczka zawiera instrukcję instalacji. Pobierzesz ją bez konta GitHub i składania zamówienia. Jeśli chcesz wesprzeć moją pracę, [wybierz adres do dobrowolnej wpłaty](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads#dobrowolne-wsparcie).
 
+## Podglądy WWW i filmy
+
+Tak wyglądają oba sklepy po imporcie pełnych paczek 1.0.0 do WordPressa. Każdy podgląd można otworzyć na telefonie lub komputerze bez instalacji i logowania. Filmy mają polskie napisy w obrazie (MP4, H.264, 1920 × 1080, 30 kl./s).
+
+Filmy pokazują pełne paczki instalacyjne ZIP. Importer Community w tym repozytorium tworzy własny zestaw startowy z pięcioma stronami i trzema przykładowymi produktami.
+
+### Organic Chemistry Alpha
+
+[Wejdź do sklepu](https://organic-chemistry-alpha-podglad.lxlewy.chatgpt.site/) · [Obejrzyj film (40 s)](https://organic-chemistry-alpha-podglad.lxlewy.chatgpt.site/film/Organic-Chemistry-Alpha-1.0.0.mp4) · [Pobierz MP4 z repozytorium (4,6 MB)](./Organic-Chemistry-Alpha-1.0.0.mp4?raw=1)
+
+Pełne wydanie zawiera **133 produkty WooCommerce i 151 wariantów**. Wpisz `pompa`, otwórz kartę **Pompa próżniowa z eksykatorem** i zmień ilość na dwie sztuki. Koszyk przeliczy 2 × 370 € na **740 €**. Zawartość koszyka zapisuje się w przeglądarce. Przyjmowanie zamówień i płatności wymaga własnej instalacji. W zakładce **Modele** wyszukaj kwas octowy (`64-19-7`), obróć model 3D i przełącz widok na mapę potencjału elektrostatycznego (MEP).
+
+**W filmie**  
+0:00 strona główna · 0:06 wyszukiwanie · 0:12 karta pompy · 0:18 koszyk · 0:23 katalog 22 urządzeń · 0:29 model 3D · 0:34 mapa MEP.
+
+### LidocaineShop
+
+[Wejdź do katalogu](https://lidocaineshop-podglad.lxlewy.chatgpt.site/) · [Obejrzyj film (36 s)](https://lidocaineshop-podglad.lxlewy.chatgpt.site/film/LidocaineShop-1.0.0.mp4) · [Pobierz MP4 z repozytorium (3,9 MB)](./LidocaineShop-1.0.0.mp4?raw=1)
+
+Po imporcie strona główna działa jako katalog w trybie wakacyjnym. Wyszukaj `94-09-7`, aby znaleźć dwie pozycje prowadzące do właściwych stron katalogu PDF. W zakładce **Urządzenia** zaznacz reaktory **SF-50L** i **SF-100L**, a następnie wybierz **Porównaj**. Zestawienie pokazuje pojemność, moc, zasilanie i cenę. Na karcie reaktora można wybrać jeden z ośmiu języków i pobrać specyfikację w PDF.
+
+**W filmie**  
+0:00 strona główna · 0:06 numer CAS · 0:12 trzy kolekcje urządzeń · 0:18 wybór reaktorów · 0:23 porównanie · 0:30 dokumentacja PDF.
+
 ## Uruchom własny sklep
 
 Potrzebujesz WordPressa z możliwością instalacji własnych motywów i wtyczek. Możesz zacząć za darmo na własnym komputerze. Publiczne uruchomienie zwykle wiąże się z kosztami domeny i hostingu. Sklep przyjmujący zamówienia wymaga HTTPS i własnej konfiguracji płatności. Operator może naliczać prowizję. Sprawdziliśmy zestaw z WordPressem 7.1.5, WooCommerce 11.3.1, PHP 8.4 i MariaDB 11.8. [Wymagania WooCommerce](https://woocommerce.com/document/server-requirements/).
