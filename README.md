@@ -1,3 +1,5 @@
+[![Przejdź do sklepu Organic Chemistry Alpha](./organic-chemistry-alpha-banner.jpg)](https://organicchemistryalpha.com/)
+
 # OCA Community Store
 
 [Polski](README.md) · [Deutsch](README.de.md) · [English](README.en.md)
