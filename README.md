@@ -1,16 +1,24 @@
-[![Przejdź do sklepu Organic Chemistry Alpha](./organic-chemistry-alpha-banner.svg)](https://organicchemistryalpha.com/)
+[![Odwiedź Organic Chemistry Alpha](./organic-chemistry-alpha-banner.svg)](https://organicchemistryalpha.com/)
+
+[![Organic Chemistry Alpha Coin (OCAMOL) na Solanie — otwórz stronę projektu](./ocamol-banner.webp)](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide)
+
+**Poradniki OCAMOL (PDF)** · ⭐ [Polski](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/OCAMOL-PL.pdf) · ⭐ [English](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/OCAMOL-EN.pdf) · ⭐ [Deutsch](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/OCAMOL-DE.pdf) · ⭐ [Українська](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/OCAMOL-UK.pdf)
 
 # OCA Community Store
 
-[Polski](README.md) · [Deutsch](README.de.md) · [English](README.en.md)
+**Język opisu** · [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
+
+**[Pobierz bezpłatny instalator Organic Chemistry Alpha 1.1.0 · ZIP 990,7 MB](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/Organic-Chemistry-Alpha-1.1.0.zip)** · [Sumy SHA-256](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/SHA256SUMS.txt)
+
+Pełny sklep WooCommerce zawiera 135 produktów, 151 wariantów i 680 wpisów. W sekcji naukowej znajdziesz filmy oraz 86 zestawów ilustracji 2D, 3D i MEP. Paczka zawiera także asystenta sklepu.
+
+Rozpakuj ZIP i otwórz `ZACZNIJ-TUTAJ.md`. Przygotuj nową witrynę WordPress z pustą bazą danych. Konfigurację własnych kluczy API, poczty i płatności opisuje `Dokumentacja/Klucze-i-integracje-PL.md`.
 
 Bezpłatny sklep z wyposażeniem oparty na pracy wykonanej dla **organicchemistryalpha.com**. Zawiera katalog ze specyfikacjami, poradnik kupującego oraz etapowy proces dostawy i płatności.
 
 Ten projekt powstał dla osób, których nie stać na zlecenie budowy własnej witryny. Możesz bezpłatnie pobrać kod, zmienić wygląd, prowadzić własny sklep i udostępniać swoje zmiany na warunkach licencji.
 
-<a href="https://github.com/Organic-Chemistry-Alpha/store-installation-downloads/releases/download/v1.0.0/Organic-Chemistry-Alpha-1.0.0.zip"><kbd><strong>Pobierz bezpłatnie pełne wydanie Organic Chemistry Alpha 1.0.0 (ZIP)</strong></kbd></a>
-
-Paczka zawiera instrukcję instalacji. Pobierzesz ją bez konta GitHub i składania zamówienia. Jeśli chcesz wesprzeć moją pracę, [wybierz adres do dobrowolnej wpłaty](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads#dobrowolne-wsparcie).
+[Wesprzyj projekt dobrowolną wpłatą](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads#dobrowolne-wsparcie).
 
 ## Podglądy WWW i filmy
 
@@ -36,7 +44,7 @@ Po imporcie strona główna działa jako katalog w trybie wakacyjnym. Wyszukaj `
 **W filmie**  
 0:00 strona główna · 0:06 numer CAS · 0:12 trzy kolekcje urządzeń · 0:18 wybór reaktorów · 0:23 porównanie · 0:30 dokumentacja PDF.
 
-## Uruchom własny sklep
+## Instalacja wersji startowej Community
 
 Potrzebujesz WordPressa z możliwością instalacji własnych motywów i wtyczek. Możesz zacząć za darmo na własnym komputerze. Publiczne uruchomienie zwykle wiąże się z kosztami domeny i hostingu. Sklep przyjmujący zamówienia wymaga HTTPS i własnej konfiguracji płatności. Operator może naliczać prowizję. Sprawdziliśmy zestaw z WordPressem 7.1.5, WooCommerce 11.3.1, PHP 8.4 i MariaDB 11.8. [Wymagania WooCommerce](https://woocommerce.com/document/server-requirements/).
 
