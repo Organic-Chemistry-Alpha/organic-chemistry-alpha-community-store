@@ -1,4 +1,4 @@
-[![Przejdź do sklepu Organic Chemistry Alpha](./organic-chemistry-alpha-banner.jpg)](https://organicchemistryalpha.com/)
+[![Przejdź do sklepu Organic Chemistry Alpha](./organic-chemistry-alpha-banner.svg)](https://organicchemistryalpha.com/)
 
 # OCA Community Store
 
