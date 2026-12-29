@@ -9,6 +9,8 @@
 **Мова сторінки** · [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
 > **[OCA Science Studio](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=uk)** · Обертайте молекулу в 3D і порівнюйте її з картою електростатичного потенціалу. [Підтримайте проєкт на Patronite](https://patronite.pl/oca-science-studio). Внески фінансують безкоштовні навчальні інструменти з хімії та перевірку моделей.
+>
+> Порівняйте [воду](https://organicchemistryalpha.com/oca-science-films/?l=en#01) та [CO₂](https://organicchemistryalpha.com/oca-science-films/?l=en#02) за 32 секунди (відео англійською). [Обертайте моделі в «Otwarta próba» (польською)](https://organicchemistryalpha.com/oca-otwarta-proba/) · Усі 30 відео [польською](https://organicchemistryalpha.com/oca-science-films/?l=pl) · [англійською](https://organicchemistryalpha.com/oca-science-films/?l=en) · [німецькою](https://organicchemistryalpha.com/oca-science-films/?l=de) · [Репозиторій Studio](https://github.com/Organic-Chemistry-Alpha/oca-science-studio)
 
 **[Безкоштовно завантажити інсталяційний пакет Organic Chemistry Alpha 1.1.0 · ZIP 990,7 МБ](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/Organic-Chemistry-Alpha-1.1.0.zip)** · [Контрольні суми SHA-256](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/SHA256SUMS.txt)
 

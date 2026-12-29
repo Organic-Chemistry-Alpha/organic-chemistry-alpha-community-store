@@ -9,6 +9,8 @@
 **Sprache dieser Seite** · [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
 > **[OCA Science Studio](https://organicchemistryalpha.com/sekcja-naukowa/?oca_lang=de)** · Drehe ein Molekül in 3D und vergleiche es mit der Karte seines elektrostatischen Potenzials. [Unterstütze das Projekt auf Patronite](https://patronite.pl/oca-science-studio). Deine Beiträge finanzieren kostenlose Lernangebote für Chemie und die Überprüfung der Modelle.
+>
+> Vergleiche [Wasser](https://organicchemistryalpha.com/oca-science-films/?l=de#01) und [CO₂](https://organicchemistryalpha.com/oca-science-films/?l=de#02) in 32 Sekunden. [Modelle in „Otwarta próba“ drehen (auf Polnisch)](https://organicchemistryalpha.com/oca-otwarta-proba/) · [Alle 30 Filme](https://organicchemistryalpha.com/oca-science-films/?l=de) · [Studio-Repository](https://github.com/Organic-Chemistry-Alpha/oca-science-studio)
 
 **[Kostenloses Installationspaket für Organic Chemistry Alpha 1.1.0 herunterladen · ZIP 990,7 MB](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/Organic-Chemistry-Alpha-1.1.0.zip)** · [SHA-256-Prüfsummen](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store/releases/download/v1.1.0/SHA256SUMS.txt)
 
